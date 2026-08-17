@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_b_data",
+  "source_file": "BUSINESS_CASE_STUDY_FC - edited/SAS/Programs/B_Data.sas",
+  "source_blob_sha": "56ee846bab5913ec85485a0f34c3d6289b1ac4f1",
+  "source_commit": "dbe04f8d6e17e0e58a2e8baa6430bab55b04b424",
+  "notes": "Exercises the full B_Data.sas derivation chain unchanged (gender/title inference, Greeting + address/postcode household key, Household_ID/pri_householder retain-and-first., contact-preference split, interests-code-to-boolean block, CNTLIN destination format, 6-week deposit/balance split, shareholders + household_only PROC SQL joins). raw.* inputs are rebuilt in-bundle from small inline samples of the same column shape since B_Data.sas normally consumes datasets built earlier in the pipeline by A_Importing.sas."
+}

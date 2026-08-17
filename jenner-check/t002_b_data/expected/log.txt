@@ -1,0 +1,134 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library RAW assigned path=..
+NOTE: Library STAGING assigned path=..
+NOTE: Library DETAIL assigned path=..
+NOTE: Library MARTS assigned path=..
+NOTE: Library EXCEPTS assigned path=..
+NOTE: Library SHARED assigned path=..
+NOTE: DATA raw.households
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote raw.households (8 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw.bookings
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote raw.bookings (4 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw.destinations
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote raw.destinations (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw.loyalty
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote raw.loyalty (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA staging.households_detail
+
+
+NOTE: Read 8 rows from raw.households.
+NOTE: Wrote staging.households_detail (8 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=staging.households_detail
+
+NOTE: Read 8 rows from staging.households_detail.
+NOTE: Wrote staging.households_detail (8 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA staging.households_detail
+
+
+NOTE: Read 8 rows from staging.households_detail.
+NOTE: Wrote staging.households_detail (8 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA marts.contact_post marts.contact_email excepts.contact_unknown
+
+NOTE: Multi-output DATA step splits stream into: marts.contact_post marts.contact_email excepts.contact_unknown
+
+NOTE: Read 8 rows from staging.households_detail.
+NOTE: Wrote marts.contact_post (2 rows, 9 columns).
+NOTE: Wrote marts.contact_email (4 rows, 9 columns).
+NOTE: Wrote excepts.contact_unknown (0 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA detail.households_detail
+
+
+NOTE: Read 8 rows from staging.households_detail.
+NOTE: Wrote detail.households_detail (8 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA shared.destinations_format
+
+
+NOTE: Read 3 rows from raw.destinations.
+NOTE: Wrote shared.destinations_format (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=SHARED
+
+NOTE: CNTLIN: Loaded 3 format entries from shared.destinations_format
+NOTE: DATA staging.bookings
+
+
+NOTE: Read 4 rows from raw.bookings.
+NOTE: Wrote staging.bookings (4 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=staging.bookings
+
+NOTE: Read 4 rows from staging.bookings.
+NOTE: Wrote work.bookings (4 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA marts.bookings_deposit marts.bookings_balance
+
+NOTE: Multi-output DATA step splits stream into: marts.bookings_deposit marts.bookings_balance
+
+NOTE: Read 4 rows from work.bookings.
+NOTE: Wrote marts.bookings_deposit (1 rows, 14 columns).
+NOTE: Wrote marts.bookings_balance (3 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table marts.shareholders created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table marts.household_only created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=detail.households_detail
+
+NOTE: PROC PRINT completed: 8 observations printed, 34 variables
+NOTE: PROC PRINT data=marts.bookings_deposit
+
+NOTE: PROC PRINT completed: 1 observations printed, 14 variables
+NOTE: PROC PRINT data=marts.household_only
+
+NOTE: PROC PRINT completed: 5 observations printed, 34 variables

@@ -1,0 +1,11 @@
+                                          contact_email Dataset (First 3 Obs.)
+
+
+  Obs  family_name                           email1  contact_preference  customer_id
+-----  -----------  -------------------------------  ------------------  -----------
+    1  Swinburn     paris.swinburn@sascasestudy.com  E-Mail                      981
+    2  Frere        allison.frere@sascasestudy.com   E-Mail                      992
+    3  Ghey         rachel.ghey@sascasestudy.com     E-Mail                     1020
+
+... 1 more observations (showing 3 of 4)
+

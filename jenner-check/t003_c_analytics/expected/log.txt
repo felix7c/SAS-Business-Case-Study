@@ -1,0 +1,102 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DETAIL assigned path=..
+NOTE: Library STAGING assigned path=..
+NOTE: Library MARTS assigned path=..
+NOTE: Library SHARED assigned path=..
+NOTE: DATA detail.households_detail
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote detail.households_detail (7 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA staging.bookings
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote staging.bookings (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset work.interests_freq_ has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=work.interests_freq_
+
+NOTE: Created 14 rows.
+NOTE: Output written to /tmp/work/r_2625e7a43deb465a985f5bc19f75d1fe/work/d52af5a2-bd00-4e7b-b4bc-6e2dd4d5b35b/interests_freq__t.avro.
+NOTE: DATA marts.interests_freq
+
+
+NOTE: Read 14 rows from work.interests_freq__t.
+NOTE: Wrote marts.interests_freq (14 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.bookings_made created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FORMAT library=SHARED
+
+NOTE: FORMAT age_fmt defined (9 ranges).
+NOTE: DATA work.bookings_made_age
+
+
+NOTE: Read 6 rows from work.bookings_made.
+NOTE: Wrote work.bookings_made_age (6 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset work.interests_freq_age has 6 observations and 15 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=work.interests_freq_age
+
+NOTE: Created 15 rows.
+NOTE: Output written to /tmp/work/r_2625e7a43deb465a985f5bc19f75d1fe/work/d52af5a2-bd00-4e7b-b4bc-6e2dd4d5b35b/interests_freq_age_t.avro.
+NOTE: DATA marts.interests_freq_age
+
+
+NOTE: Read 15 rows from work.interests_freq_age_t.
+NOTE: Wrote marts.interests_freq_age (14 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset work.interests_freq_Gender has 3 observations and 15 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=work.interests_freq_Gender
+
+NOTE: Created 14 rows.
+NOTE: Output written to /tmp/work/r_2625e7a43deb465a985f5bc19f75d1fe/work/d52af5a2-bd00-4e7b-b4bc-6e2dd4d5b35b/interests_freq_gender_t.avro.
+NOTE: DATA marts.interests_freq_gender
+
+
+NOTE: Read 14 rows from work.interests_freq_gender_t.
+NOTE: Wrote marts.interests_freq_gender (14 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=marts.interests_freq_gender
+
+NOTE: Read 14 rows from marts.interests_freq_gender.
+NOTE: Wrote work.interests_freq_gender_f (14 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=marts.interests_freq_gender
+
+NOTE: Read 14 rows from marts.interests_freq_gender.
+NOTE: Wrote work.interests_freq_gender_m (14 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=marts.interests_freq
+
+NOTE: PROC PRINT completed: 14 observations printed, 2 variables
+NOTE: PROC PRINT data=marts.interests_freq_age
+
+NOTE: PROC PRINT completed: 14 observations printed, 7 variables
+NOTE: PROC PRINT data=marts.interests_freq_gender
+
+NOTE: PROC PRINT completed: 14 observations printed, 4 variables
