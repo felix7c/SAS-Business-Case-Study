@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T09:50:54Z",
+  "_captured_run_id": "r_74217dc58a2f4beeb16d53b0c21b1c6c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote raw.households (7 rows, 17 columns).",
+    "NOTE: Wrote raw.bookings (6 rows, 12 columns).",
+    "NOTE: Wrote raw.loyalty (3 rows, 6 columns).",
+    "NOTE: PROC CONTENTS completed: 7 observations, 17 variables",
+    "NOTE: PROC PRINT completed: 6 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

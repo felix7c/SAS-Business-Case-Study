@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T10:05:00Z",
+  "_captured_run_id": "r_2625e7a43deb465a985f5bc19f75d1fe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset work.interests_freq_ has 1 observations and 14 variables.",
+    "NOTE: Output dataset work.interests_freq_age has 6 observations and 15 variables.",
+    "NOTE: Output dataset work.interests_freq_Gender has 3 observations and 15 variables.",
+    "NOTE: PROC PRINT completed: 14 observations printed, 2 variables",
+    "NOTE: PROC PRINT completed: 14 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

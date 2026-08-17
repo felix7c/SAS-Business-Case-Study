@@ -1,0 +1,129 @@
+                                                   Households Dataset
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: raw.Households
+Observations:  7
+Variables:     17
+Label:         Households Dataset
+
+Variables (in alphabetical order):
+
+  #  Variable            Type    Len  Format  Label
+---  ------------------  ----  -----  ------  ----------------------------
+  1  Address_1           Char    150  $150.   Address1
+  2  Address_2           Char     60  $60.    Address2
+  3  Address_3           Char     40  $40.    Address3
+  4  Address_4           Char     40  $40.    Address4
+  5  Contact_Date         Num      8  DATE9.  Date Customer Last Contacted
+  6  Contact_Preference  Char     15  $15.    Customers Contact Preference
+  7  Customer_Id          Num      8  15.     Customer Identification
+  8  Customer_StartDate   Num      8  DATE9.  Customer Enrolment Date
+  9  DOB                  Num      8  DATE9.  Date of Birth
+ 10  Email1              Char     60  $60.    Email Address
+ 11  Family_Name         Char     40  $40.    Family Name
+ 12  Forename            Char     40  $40.    
+ 13  Gender              Char     10  $10.    
+ 14  Interests           Char     15  $15.    Customer Interests
+ 15  Loyalty_Id          Char     15  $15.    Loyalty Identification
+ 16  Postcode            Char      8  $8.     
+ 17  Title               Char     15  $15.    
+
+-------------------------------------------------------------------------------
+
+                                                    Bookings Dataset
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: raw.Bookings
+Observations:  6
+Variables:     12
+Label:         Bookings Dataset
+
+Variables (in alphabetical order):
+
+  #  Variable          Type    Len  Format  Label
+---  ----------------  ----  -----  ------  ----------------------------
+  1  booked_date        Num      8  DATE9.  Date Customer Booked Holiday
+  2  booking_id         Num      8  12.     Booking ID
+  3  brochure_code     Char      6  $6.     Brochure of Destination
+  4  customer_id        Num      8  12.     Customer ID
+  5  departure_date     Num      8  DATE9.  Holiday Departure Date
+  6  destination_code  Char      6  $6.     Destination Code
+  7  duration           Num      8  5.      Number of Nights
+  8  family_name       Char     60  $60.    Family Name
+  9  holiday_cost       Num      8  12.2    Total Cost of Holiday
+ 10  insurance_code     Num      8  1.      Customer Added Insurance
+ 11  pax                Num      8  8.      Number of Passengers
+ 12  room_type         Char     20  $20.    Room Type
+
+-------------------------------------------------------------------------------
+
+                                                  Destinations Dataset
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: raw.Destinations
+Observations:  6
+Variables:     2
+Label:         Destinations Dataset
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----
+  1  CODE         Char      4  $4.     
+  2  DESCRIPTION  Char     60  $60.    
+
+-------------------------------------------------------------------------------
+
+                                                    Loyalty Dataset
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: raw.Loyalty
+Observations:  3
+Variables:     6
+Label:         Loyalty Dataset
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----------------------
+  1  Account_Id      Num      8  15.     Loyalty Identification
+  2  Current_Value   Num      8  12.2    Current Share Value
+  3  Initial_Value   Num      8  12.2    Initial Share Value
+  4  Invested_Date   Num      8  DATE9.  Investment Date
+  5  Investor_Type  Char     15  $15.    Type of Investor
+  6  Loyalty_Id     Char     15  $15.    Customer Account Number
+
+-------------------------------------------------------------------------------
+
+
+  Obs  Customer Identification                               Family Name                                  Forename            Title      Gender  Date of Birth  Loyalty Identification                                                                                                                                                Address1                                                      Address2                                  Address3                                  Address4  Postcode                                                 Email Address  Customers Contact Preference  Customer Interests  Customer Enrolment Date  Date Customer Last Contacted
+-----  -----------------------  ----------------------------------------  ----------------------------------------  ---------------  ----------  -------------  ----------------------  ------------------------------------------------------------------------------------------------------------------------------------------------------  ------------------------------------------------------------  ----------------------------------------  ----------------------------------------  --------  ------------------------------------------------------------  ----------------------------  ------------------  -----------------------  ----------------------------
+    1                      943  Mountford                                 Nico                                      Mr               M               18JAN1957  L167091                 120 Chaucer Way                                                                                                                                         Northwich                                                     Cheshire                                  England                                   CW9 6DS   nico.mountford@sascasestudy.com                               DNM                           ABC                               23MAR2002                     10NOV2014
+    2                      981  Swinburn                                  Paris                                     Miss             F               10APR1956                          137 Rose Cottages                                                                                                                                       Birmingham                                                    West Midlands                             England                                   B29 6SE   paris.swinburn@sascasestudy.com                               Post                          F                                 03JAN2000                     05AUG2013
+    3                      992  Frere                                     Allison                                   Mrs              F               13SEP1961                          39 Clarence Clump                                                                                                                                       Oldham                                                        Lancashire                                England                                   OL6 0ZN   allison.frere@sascasestudy.com                                E-Mail                        F                                 01APR2005                     08JUL2014
+    4                     1020  Ghey                                                                                                                 08OCT1945                          98 Coltart Rd                                                                                                                                           Redruth                                                       Cornwall                                  England                                   TR15 2DH  rachel.ghey@sascasestudy.com                                  E-Mail                        T                                 25JUL1990                     26OCT2014
+    5                     1044  Hancock                                   Freddie                                   Mr               M               02FEB1970  L109714                 4 Mill Lane                                                                                                                                             Preston                                                       Lancashire                                England                                   PR1 2AB   freddie.hancock@sascasestudy.com                              Post                          DJ                                12JUN2011                     01JAN2015
+    6                     1051  Okafor                                    Grace                                     Mrs              F               19MAY1980                          22 Elm Grove                                                                                                                                            Leeds                                                         Yorkshire                                 England                                   LS1 4HT   grace.okafor@sascasestudy.com                                 E-Mail                        BN                                04FEB2013                     15MAR2015
+    7                     1067  Petrov                                    Ivan                                      Mr               M               30JUL1965                          8 Riverside Close                                                                                                                                       Bristol                                                       Avon                                      England                                   BS1 5TT   ivan.petrov@sascasestudy.com                                  Unknown                       HJ                                10SEP2008                     20DEC2014
+
+  Obs                                                   Family Name  Brochure of Destination             Room Type    Booking ID   Customer ID  Date Customer Booked Holiday  Holiday Departure Date  Number of Nights  Number of Passengers  Customer Added Insurance  Total Cost of Holiday  Destination Code
+-----  ------------------------------------------------------------  -----------------------  --------------------  ------------  ------------  ----------------------------  ----------------------  ----------------  --------------------  ------------------------  ---------------------  ----------------
+    1  Swinburn                                                      O                        Double                      100026           981                     15AUG2012               03SEP2012                 7                     2                         0                1342.44  BC
+    2  Frere                                                         V                        Family                      100041           992                     20JUL2013               19APR2014                 7                     5                         1                2114.92  CN
+    3  Ghey                                                          M                        Family                      100054          1020                     02NOV2012               16AUG2013                 7                     4                         1                2675.90  AA
+    4  Hancock                                                       F                        Double                      100072          1044                     14DEC2013               16JAN2014                 7                     2                         0                1696.14  AB
+    5  Okafor                                                        V                        Tripple                     100088          1051                     05JAN2014               12FEB2015                10                     3                         1                3220.00  AC
+    6  Petrov                                                        O                        Single                      100095          1067                     22MAR2014               30JUN2014                 5                     1                         0                 810.50  AE
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_a_importing",
+  "source_file": "BUSINESS_CASE_STUDY_FC - edited/SAS/Programs/A_Importing.sas",
+  "source_blob_sha": "c4e2f250c765f832d3e9a8de31b3c63dc57bf905",
+  "source_commit": "dbe04f8d6e17e0e58a2e8baa6430bab55b04b424",
+  "notes": "Adapts the four raw imports (Households/Bookings/Destinations/Loyalty) and the ODS_PDF_Contents macro loop unchanged; INFILE reads from &data_location CSV/DAT files were swapped for inline DATALINES of the same column shape since the bundle ships no sibling data files."
+}

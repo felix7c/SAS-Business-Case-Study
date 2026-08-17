@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T10:10:00Z",
+  "_captured_run_id": "r_54f83bc01cf64c068923c79cefe871cf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote marts.contact_email (4 rows, 4 columns).",
+    "NOTE: Option TITLE3 changed to contact_email Dataset (First 3 Obs.).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

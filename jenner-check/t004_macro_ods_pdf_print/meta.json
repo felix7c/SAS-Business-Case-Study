@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_ods_pdf_print",
+  "source_file": "BUSINESS_CASE_STUDY_FC - edited/SAS/Macros/ODS_PDF_Print.sas",
+  "source_blob_sha": "9186ee47ae8d8ac7cd8d949ffc291fc09efba76e",
+  "source_commit": "dbe04f8d6e17e0e58a2e8baa6430bab55b04b424",
+  "notes": "Standalone caller for the ODS_PDF_Print macro (unchanged body) with a valid numeric n_obs; the repo itself only calls this macro from B_Data.sas's report block, so this bundle exercises it directly against a small mart-shaped dataset built in-bundle. Note: the macro's own %sysfunc(verify(strip(&n_obs.),'0123456789')) guard is inverted (VERIFY returns nonzero for a NON-digit string, so the %then branch documented '*check if positive numeric integer' actually runs on invalid input) - a pre-existing bug in the source macro, not exercised by this bundle since the point is to demonstrate the macro's intended path running cleanly on Jenner."
+}

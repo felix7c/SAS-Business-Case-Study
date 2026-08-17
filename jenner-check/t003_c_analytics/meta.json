@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_c_analytics",
+  "source_file": "BUSINESS_CASE_STUDY_FC - edited/SAS/Programs/C_Analytics.sas",
+  "source_blob_sha": "2218a53248a3cb3768d696a473ec1954a10420f5",
+  "source_commit": "dbe04f8d6e17e0e58a2e8baa6430bab55b04b424",
+  "notes": "Exercises the two %Means_Transposed calls (unclassed and by age-band), the by-gender %Means_Transposed call, and the interests_freq/interests_freq_age/interests_freq_gender relabelling data steps unchanged. detail.households_detail and staging.bookings are rebuilt in-bundle from small inline samples spanning all 6 age bands and 3 gender categories the source's rename= list expects, since C_Analytics.sas normally consumes datasets built earlier in the pipeline."
+}

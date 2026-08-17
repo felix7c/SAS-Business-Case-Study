@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T09:56:00Z",
+  "_captured_run_id": "r_9975d0c04dcd46d0abc3f715921758cb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote staging.households_detail (8 rows, 20 columns).",
+    "NOTE: Wrote marts.contact_post (2 rows, 9 columns).",
+    "NOTE: Wrote detail.households_detail (8 rows, 34 columns).",
+    "NOTE: CNTLIN: Loaded 3 format entries from shared.destinations_format",
+    "NOTE: PROC PRINT completed: 8 observations printed, 34 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
